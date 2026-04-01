@@ -2,3 +2,4 @@
 *.pen
 node_modules/
 .env
+.claude/
