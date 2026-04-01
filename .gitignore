@@ -1,0 +1,4 @@
+.DS_Store
+*.pen
+node_modules/
+.env

@@ -1,0 +1,40 @@
+# wireframe-to-hifi.config.yaml
+# Copy this file to your project root and customize for your design system.
+# See examples/bridgesync/config.yaml for a complete real-world example.
+
+project_name: "My App"
+user_name: ""                          # Your name (used in playbook entries)
+communication_language: "English"      # Language for skill output
+user_skill_level: "intermediate"       # beginner | intermediate | advanced
+
+design_system:
+  framework: "shadcn"                  # shadcn | custom
+  preset_code: ""                      # shadcn preset code (e.g., "bInDe40"), leave empty for custom
+  primary_color_light: "#000000"       # Primary color (light mode, hex)
+  primary_color_dark: "#ffffff"        # Primary color (dark mode, hex)
+  font_family: "Inter"                 # UI font family available in Pencil
+  icon_library: "lucide"               # Icon library: lucide (Pencil built-in) or hugeicons
+  radius_base: 14                      # Base border radius in px (Tailwind --radius)
+
+paths:
+  wireframes_dir: "{project-root}/wireframes"            # Excalidraw .excalidraw files
+  pen_file: "{project-root}/designs/app.pen"             # Master Pencil design file
+  exports_dir: "{project-root}/designs/exports"          # PNG export output
+  playbook: "{project-root}/designs/playbook.md"         # Auto-improvement knowledge base
+  screen_log: "{project-root}/designs/screen-log.yaml"   # Screen completion tracking
+  components_dir: "{project-root}/src/components/ui"     # (optional) shadcn component source
+  ux_spec: ""                                            # (optional) UX specification path
+  globals_css: "{project-root}/src/app/globals.css"      # (optional) CSS custom properties
+  design_system_doc: ""                                  # (optional) Design system documentation
+
+# Optional: Define project personas for density/emotion targeting in step 3
+# If omitted, generic archetypes (Power User, Casual User, External/Client, Admin) are used.
+personas:
+  - name: "Power User"
+    density: "dense"                   # dense | medium | minimal | low
+    emotion: "empowerment"             # What should the user feel on screens for this persona?
+    description: "Active daily, complex workflows, data-heavy views"
+  - name: "End User"
+    density: "medium"
+    emotion: "confidence"
+    description: "Standard usage, balanced content, clear navigation"

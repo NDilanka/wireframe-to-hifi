@@ -1,0 +1,45 @@
+# wireframe-to-hifi.config.yaml — BridgeSync Example
+# This is the actual configuration used to convert 94 screens for the BridgeSync project.
+
+project_name: "BridgeSync"
+user_name: "Navee"
+communication_language: "English"
+user_skill_level: "intermediate"
+
+design_system:
+  framework: "shadcn"
+  preset_code: "bInDe40"
+  primary_color_light: "#497d00"
+  primary_color_dark: "#3c6300"
+  font_family: "Inter"
+  icon_library: "lucide"
+  radius_base: 14
+
+paths:
+  wireframes_dir: "{project-root}/_bmad-output/excalidraw-diagrams/wireframes"
+  pen_file: "{project-root}/uis/BridgeSync-UI.pen"
+  exports_dir: "{project-root}/_bmad-output/pen-designs/exports"
+  playbook: "{project-root}/_bmad-output/pen-designs/design-playbook.md"
+  screen_log: "{project-root}/_bmad-output/pen-designs/screen-log.yaml"
+  components_dir: "{project-root}/bridgesync/src/components/ui"
+  ux_spec: "{project-root}/_bmad-output/planning-artifacts/ux-design-specification.md"
+  globals_css: "{project-root}/bridgesync/src/app/globals.css"
+  design_system_doc: "{project-root}/bridgesync/docs/design-system.md"
+
+personas:
+  - name: "Maya (PM)"
+    density: "dense"
+    emotion: "Relief + Empowerment"
+    description: "Active daily, approval workflows, data-heavy views"
+  - name: "Alex (Developer)"
+    density: "minimal"
+    emotion: "Invisible Competence"
+    description: "Zero friction, minimal UI, optional access"
+  - name: "Sarah (Client)"
+    density: "low"
+    emotion: "Confident Trust"
+    description: "Low complexity, PWA consumer, 3x/week"
+  - name: "David (Admin)"
+    density: "dense"
+    emotion: "Calm Control"
+    description: "Full access, traffic light dashboards, command center"
